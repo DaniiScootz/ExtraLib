@@ -4,7 +4,12 @@ plugins {
     id 'com.gradleup.shadow' version '9.6.1'
 }
 
-java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
 
 base {
     archivesName = "${project_name}"
@@ -91,3 +96,4 @@ modrinth {
 build.finalizedBy('versionedRelease')
 
 apply from: rootProject.file('gradle/curseforge.gradle')
+

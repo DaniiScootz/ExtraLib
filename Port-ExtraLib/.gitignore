@@ -1,0 +1,10 @@
+.idea/
+.gradle/
+
+build/
+release/
+
+**/build/
+**/bin/
+**/.gradle/
+**/run/

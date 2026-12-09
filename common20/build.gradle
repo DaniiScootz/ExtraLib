@@ -2,7 +2,12 @@ plugins {
     id 'fabric-loom'
 }
 
-java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
 
 dependencies {
     minecraft 'com.mojang:minecraft:1.20.1'
@@ -22,3 +27,4 @@ tasks.named('remapJar') {
 tasks.withType(JavaCompile).configureEach {
     options.compilerArgs.add('-proc:none')
 }
+

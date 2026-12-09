@@ -1,0 +1,12 @@
+pluginManagement {
+    repositories {
+        mavenCentral()
+        gradlePluginPortal()
+        maven { url = "https://maven.neoforged.net/releases" }
+        maven { url = "https://maven.fabricmc.net/" }
+    }
+}
+
+rootProject.name = project_name
+
+include 'core', 'common20', 'forge20', 'fabric20', 'common21', 'neoforge21', 'fabric21', 'common261', 'neoforge261', 'fabric261', 'common263', 'fabric263', 'common264', 'fabric264'

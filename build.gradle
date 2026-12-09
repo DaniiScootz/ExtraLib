@@ -1,6 +1,6 @@
 plugins {
-    id 'fabric-loom' version '1.19+' apply false
-    id 'net.fabricmc.fabric-loom' version '1.19+' apply false
+    id 'fabric-loom' version '1.19.7' apply false
+    id 'net.fabricmc.fabric-loom' version '1.19.7' apply false
     id 'net.neoforged.moddev' version '2.0.148' apply false
     id 'me.modmuss50.mod-publish-plugin' version '2.2.1' apply false
 }
@@ -13,7 +13,7 @@ subprojects {
     version = project_version
 
     jar {
-        archiveBaseName.set(project.name in ['core', 'common20', 'common21', 'common261'] ? "${rootProject.name}-${project.name}" : rootProject.name)
+        archiveBaseName.set(project.name in ['core', 'common20', 'common21', 'common261', 'common263', 'common264'] ? "${rootProject.name}-${project.name}" : rootProject.name)
     }
 
     tasks.withType(JavaCompile).configureEach {

@@ -1,0 +1,1 @@
+* Add optional random pitch to player and world sound helpers, with normal pitch when disabled.
